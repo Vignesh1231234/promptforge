@@ -1,0 +1,26 @@
+name: Prompt request
+description: Suggest a useful prompt for the library
+title: "[Prompt]: "
+labels: ["prompt-request"]
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: What task should the prompt help with?
+      description: Describe a real, repeatable task.
+      placeholder: "Help developers review API documentation..."
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: Intended audience
+      placeholder: "Frontend developers, technical writers..."
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example input or expected output
+    validations:
+      required: false
